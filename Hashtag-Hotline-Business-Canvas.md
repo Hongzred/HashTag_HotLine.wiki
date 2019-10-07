@@ -2,10 +2,10 @@
 
 ### Pain Points
 Often, utility companies, civil engineers and local government ask citizens to dial a phone number to call in problems. For example, ConEdison urges New Yorkers to call 1-800-752-6633 whenever there’s a smell of gas in the city streets. This is problematic for both ConEdison and concerned citizens who might call because
-- Few New Yorkers know the ConEd number by heart
-- Ascertaining a caller’s location takes time
- -Callers might not speak clearly (or their english might be less than perfect)
-- Any data to be recorded from the calls (eg. locations of frequent gas leaks, in this case) must be recorded manually each call. This introduces unnecessary human error.
+* Few New Yorkers know the ConEd number by heart
+* Ascertaining a caller’s location takes time
+* Callers might not speak clearly (or their english might be less than perfect)
+* Any data to be recorded from the calls (eg. locations of frequent gas leaks, in this case) must be recorded manually each call. This introduces unnecessary human error.
 
 ### Gain Points
 Hashtag hotline is a dashboard  application with a live feed and map to show where the public is reporting problems. Benefits include:
