@@ -1,4 +1,3 @@
-# This is our business canvas
 ### Value Proposition
 *  Customer Profile
 *  Value Map
