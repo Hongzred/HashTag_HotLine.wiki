@@ -10,7 +10,7 @@ Often, utility companies, civil engineers and local government ask citizens to d
 ### Gain Points
 Hashtag hotline is a dashboard  application with a live feed and map to show where the public is reporting problems. Benefits include:
 
-- Exact gps location of a tweet  along with an attached image, which will cut down the time needed to find the source of the problem.
+- Exact gps location of a tweet  along with an attached image can down the time needed to find the source of the problem.
 - Most New Yorkers can spell @ConEd
 * Instead of calling and waiting on the line to report a problem, a concerned citizen can tweet and then get on with their day (if they're not observing problems in their own neighborhood.)
 * We can notify customer with any updates of the issue in real-time providing peace of mind (through a twitter bot)
