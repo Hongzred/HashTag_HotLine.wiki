@@ -1,5 +1,3 @@
-# Hashtag Hotline Business Canvas
-
 ## Value Proposition:
 
 ### Pain Points
