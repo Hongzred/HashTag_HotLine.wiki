@@ -1,0 +1,1 @@
+# John as a citizen in New York City
