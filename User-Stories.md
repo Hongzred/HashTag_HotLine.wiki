@@ -39,8 +39,16 @@ In order to <get some value\> <br/>
 17. As a manager for 311 twitter page, I need to prioritize reports so I can complete urgent report first.
 
 18. As a manager for 311 twitter page, I need to automate some user interactions so I can get to other reports faster.
-
-
-	
+1. As a mother, I want to know the repair status of a gas leak so that I know the areas around my neighborhood are safe for my kids.  
+2. As a manager at a utility company, I’m interested in trends for where there are persistent gas leaks, power outages and steam pipe deterioration, so I can prioritize repairs to save maintenance costs down the line.
+3. As a Customer Service Representative at a utility company, I’d like to take a breather from customer calls (and communicate over text), so that I can step away from the most stressful part of my job.
+4. As a data analyst, I love cleaned and ready-to-use data (like the data provided by Hashtag Hotline), because it makes producing meaningful models much quicker.  
+5. As a person working two part-time jobs to keep a roof over my head, I want to know I’m safe without waiting on the phone, so that I don’t have to use my limited time.
+6. As a clean-energy advocate, I’m happy that we can know how many leaks there are so estimate the scale of their greenhouse gas emissions.
+7. As a second language learner, I’m glad to send messages over text, so that I can translate from my native language, if I get stuck on a word. 
+8. As a contractor for residential customers, I’m glad that I can report my location without having to leave the (noisy) construction site, if the surveyor my client hired was wrong in the location of the gas mains underground. 
+9. As the Superintendent of a building, I’m glad that sending a warning to the utility company about an in-apartment gas leak is as easy as sending a text, because I’ve come across older tenants who leave the gas on for hours without realizing it, so speed can be a necessity there.
+10. As a concerned neighbor, I’m glad to know if there’s been a gas leak reported in my neighborhood, because it gives me peace of mind.
+11. As an Urban Studies professor, I want to find out if minority neighborhoods are served as well as “gentrified” neighborhoods, when it comes to repairs and maintenance, so that infrastructure is shared equitably in society.	
 
 
