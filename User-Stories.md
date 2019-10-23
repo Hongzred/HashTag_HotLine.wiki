@@ -26,7 +26,7 @@ In order to <get some value\> <br/>
 
 11. As a Google Maps engineer, I need to know locations of potholes and construction so I can optimize for safer routes.
 
-12. As a new business owner, I need to be shown on google maps so I have more of an online presence.
+12. As a new business owner, I need to be shown on Google Maps so I have more of an online presence.
 
 13. As a Google Maps engineer, I need to know the locations of new businesses so I can make Google Maps as accurate as possible.
 
@@ -39,6 +39,7 @@ In order to <get some value\> <br/>
 17. As a manager for 311 twitter page, I need to prioritize reports so I can complete urgent report first.
 
 18. As a manager for 311 twitter page, I need to automate some user interactions so I can get to other reports faster.
+
 1. As a mother, I want to know the repair status of a gas leak so that I know the areas around my neighborhood are safe for my kids.  
 2. As a manager at a utility company, I’m interested in trends for where there are persistent gas leaks, power outages and steam pipe deterioration, so I can prioritize repairs to save maintenance costs down the line.
 3. As a Customer Service Representative at a utility company, I’d like to take a breather from customer calls (and communicate over text), so that I can step away from the most stressful part of my job.
@@ -51,4 +52,7 @@ In order to <get some value\> <br/>
 10. As a concerned neighbor, I’m glad to know if there’s been a gas leak reported in my neighborhood, because it gives me peace of mind.
 11. As an Urban Studies professor, I want to find out if minority neighborhoods are served as well as “gentrified” neighborhoods, when it comes to repairs and maintenance, so that infrastructure is shared equitably in society.	
 
+12. As a picky new home buyer, I want to know about the pothole and gas leak tendencies of an area I'm shopping in.
+13. As a business owner, I want to know where I should open up my new auto shop based on pothole tendencies of an area.
+14. As an Uber driver, I would love it if Google Maps would optimize routes based on pothole tendencies so I don't have to risk damaging my car driving over them.
 
